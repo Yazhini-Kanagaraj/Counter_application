@@ -1,13 +1,16 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  color: white;
+  font-weight: bold;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
+.home { background: linear-gradient(to right, #1e3c72, #2a5298); }
+.products { background: linear-gradient(to right, #ff512f, #dd2476); }
+.service { background: linear-gradient(to right, #8360c3, #2ebf91); }
+.clients { background: linear-gradient(to right, #f12711, #f5af19); }
+.portfolio { background: linear-gradient(to right, #00b09b, #96c93d); }
+.dark { background: black; color: white; }
